@@ -198,17 +198,6 @@ nav a:hover{color:var(--gold);border-color:var(--gold)}
   opacity:0;transform:translate(-50%,16px);pointer-events:none;transition:opacity .5s,transform .5s}
 #wishtoast.on{opacity:1;transform:translate(-50%,0)}
 
-/* ===== Mektup ===== */
-.letter{max-width:680px;margin:0 auto;padding:52px 42px;text-align:left;font-size:1.2rem;line-height:1.85;
-  background:linear-gradient(160deg,rgba(255,244,230,.08),rgba(255,255,255,.02));
-  position:relative}
-.letter::before{content:"";position:absolute;inset:0;border-radius:24px;
-  background:radial-gradient(600px circle at 50% 0%,rgba(232,69,122,.06),transparent 70%);pointer-events:none}
-.letter p{margin-bottom:1.2em;position:relative}
-.letter .end{text-align:center;font-family:var(--heading);color:transparent;
-  background:linear-gradient(135deg,var(--gold),var(--rose-soft));-webkit-background-clip:text;background-clip:text;
-  font-style:italic;font-size:1.3rem;margin:0}
-
 /* ===== Scroll reveal ===== */
 .reveal{opacity:0;transform:translateY(40px);transition:opacity 1.4s cubic-bezier(.4,0,.2,1),transform 1.4s cubic-bezier(.4,0,.2,1)}
 .reveal.in{opacity:1;transform:none}
@@ -281,7 +270,6 @@ footer{text-align:center;padding:60px 24px 100px;color:var(--gold);font-family:v
       <li><a href="#hero"></a></li>
       <li><a href="#anilar"></a></li>
       <li><a href="#pasta"></a></li>
-      <li><a href="#mektup"></a></li>
     </ul>
   </nav>
 </header>
@@ -361,18 +349,6 @@ footer{text-align:center;padding:60px 24px 100px;color:var(--gold);font-family:v
       <small>Mumları söndürünce dileğin yıldız olup gökyüzüne uçuyo✨</small>
     </div>
     <button class="btn" id="blow" type="button">🎂 Mumları Söndür</button>
-  </section>
-
-  <section id="mektup">
-    <h2>Kalbimden Sana:</h2>
-    <div class="divider"></div>
-    <p class="sub">💌</p>
-    <article class="letter glass reveal">
-      <p>İyi ki doğdun bebeğim. ❤️</p>
-      <p>Hayatıma kattığın güzellikleri kelimelerle anlatmak zor gerçekten.Yeni yaşında yüzünde gülümseme, kalbinde mutluluk hiç eksik olmasın (benleyken). Seninle olduğum sürece umarım hep daha iyi hissedersiiin.Dilediğin her şeyin gerçek olduğu, hayallerine yaklaştığın, kendini hep değerli ve özel hissettiğin bir yaşın olsun.</p>
-      <p>Seninlee daha nice güzel anılar biriktirmek dileğiyle..</p>
-      <p class="end">İyi ki varsın, iyi ki doğdun HER ŞEYİMM ❤️</p>
-    </article>
   </section>
 </main>
 
@@ -598,7 +574,7 @@ footer{text-align:center;padding:60px 24px 100px;color:var(--gold);font-family:v
     }
   });
 
-  /* ---------- Scroll reveal (mektup + kartlar) ---------- */
+  /* ---------- Scroll reveal (kartlar) ---------- */
   var rv=document.querySelectorAll(".reveal, .card");
   if("IntersectionObserver" in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){
